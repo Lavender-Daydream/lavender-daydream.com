@@ -46,9 +46,16 @@ h1 {
     color: var(--haze);
 }
 
+#back-home {
+    a:link    { color: var(--haze); }
+    a:visited { color: var(--gilt); }
+    a:hover { color: var(--gilt); }
+    a:active { color: var(--gleam); }
+}
+
 /*Link Colors*/
-a:link    { color: var(--dusk); }
-a:visited { color: var(--iris); }
+a:link    { color: var(--deep); }
+a:visited { color: var(--specter); }
 a:hover   { color: var(--haze); }
 a:active  { color: var(--haze); }
 
